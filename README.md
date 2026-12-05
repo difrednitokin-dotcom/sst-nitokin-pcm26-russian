@@ -8,7 +8,11 @@
 
 Переработаны и проверены 5 562 текстовые записи в 19 тематических разделах. Коллективная ручная редактура с использованием велосипедной терминологии и игрового контекста выполнена Tin Niko и русскоязычным велосообществом PCM USSR; завершающая редактура — с помощью ИИ.
 
-**Статус публикации:** сборка v1.7 подготовлена для Windows, но готовый EXE ещё не прикреплён к GitHub Releases. Последний опубликованный установщик — [v1.3](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-russian/releases/tag/v1.3). Список нововведений ниже относится к v1.7, а не к старым файлам.
+**Статус публикации:** v1.7 опубликована 5 декабря 2026 года.
+
+[**Скачать EXE v1.7**](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-russian/releases/download/v1.7/PCM26_NITOKIN_RU_Setup_v1.7.exe) · [Проект для сборки](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-russian/releases/download/v1.7/PCM26_RU_v1.7_Build.zip) · [Контрольные суммы](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-russian/releases/download/v1.7/SHA256SUMS-v1.7.txt) · [Релиз](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-russian/releases/tag/v1.7)
+
+SHA-256 EXE: `14cf57c1fea7f04e3c0d553cb00c1ee09fce67a752ccb2c0af9d316bf9ae6b9b`
 
 ### Что нового в v1.7
 
@@ -35,7 +39,7 @@
 
 ## Установка v1.7
 
-1. Скачайте именно EXE v1.7 после его появления в Releases.
+1. Скачайте EXE v1.7 из Releases.
 2. Полностью закройте игру.
 3. Запустите установщик, выберите найденную копию игры или укажите корневой каталог с папками PCM и Engine.
 4. Убедитесь в совместимости и нажмите «Установить / обновить».
