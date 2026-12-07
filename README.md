@@ -2,7 +2,7 @@
 
 **Бесплатный неофициальный русификатор текста и интерфейса Pro Cycling Manager 26.**
 
-[Сайт проекта](https://difrednitokin-dotcom.github.io/nitokin-pcm26/) · [Релизы](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-russian/releases) · [Сообщить об ошибке](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-russian/issues/new)
+[Сайт проекта](https://nitokin-pcm26.pages.dev/) · [Релизы](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-russian/releases) · [Сообщить об ошибке](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-russian/issues/new)
 
 ## v1.7 — новое поколение русификатора
 
@@ -57,7 +57,7 @@ Windows 10/11 x64. Требуется [Microsoft Edge WebView2 Evergreen Runtime
 
 **Над переводом работали:** Tin Niko и русскоязычное велосообщество PCM USSR.
 
-- [Сайт проекта](https://difrednitokin-dotcom.github.io/nitokin-pcm26/)
+- [Сайт проекта](https://nitokin-pcm26.pages.dev/)
 - [Telegram Tin Niko](https://t.me/Tinnikos)
 - [Сообщество PCM USSR](https://pcm-online.net.ru/)
 - [YouTube PCM USSR](https://www.youtube.com/@pcmussr7123)
